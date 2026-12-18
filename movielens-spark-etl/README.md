@@ -43,7 +43,10 @@ upload/*.csv  →  bronze.raw_data   →  bronze.*            →  silver.*     
 ├── charts/              
                 
 ├── data/README.md       
-└── docs/                
+└── docs/
+big dataset so i did not pload it
+link for dataset
+https://grouplens.org/datasets/movielens/25m/
 ```
 
 
