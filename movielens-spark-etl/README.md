@@ -23,12 +23,6 @@ upload/*.csv  →  bronze.raw_data   →  bronze.*            →  silver.*     
 
 
 
-
-
-Step-by-step with screenshots-level detail:
-**[docs/DATABRICKS_GUIDE.md](docs/DATABRICKS_GUIDE.md)**.
-For the video-call defence: **[docs/VIVA_CHEATSHEET.md](docs/VIVA_CHEATSHEET.md)**.
-
 ## Key results
 
 - **Drama** is the largest genre: 25,606 movies (41% of the catalogue)
@@ -38,7 +32,6 @@ For the video-call defence: **[docs/VIVA_CHEATSHEET.md](docs/VIVA_CHEATSHEET.md)
   not organic activity
 - Only **1.7%** of the 65,393 distinct user tags match the genome vocabulary
 
-Full details in `report/MovieLens_Spark_Project_Report.pdf`.
 
 ## Repository layout
 
